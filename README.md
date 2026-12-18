@@ -9,7 +9,8 @@
 | Goal | Start here |
 | --- | --- |
 | Track a website automatically | [Browser tracker](https://watchdog.io/docs/tracker) for pageviews, SPA navigation and visible time |
-| Serve the tracker and collect events on your own domain | [First-party proxy](https://github.com/watchdogio/watchdog-proxy) with a Node.js route and offline tests |
+| Reduce third-party blocking on a Cloudflare site | [Cloudflare Worker + Wrangler](https://github.com/watchdogio/watchdog-cloudflare-worker) serves the script and collects events at `/insights` on your domain |
+| Run the first-party proxy on your own server | [Node.js route](https://github.com/watchdogio/watchdog-proxy) with offline tests |
 | Track app screens and actions | [Tracking clients](#tracking-clients) for 20 languages and platforms |
 | Add a new language | [HTTP contract and verification checklist](HTTP.md) |
 | Analyze your files offline | [Bucket format and local viewer](https://github.com/watchdogio/watchdog-bucket-spec) for daily totals and page rankings |
@@ -25,7 +26,7 @@
 <script defer src="https://t.watchdog.io/w.js" data-site="wd_YOUR_SITE_ID"></script>
 ```
 
-For a first-party installation, use the [proxy embed](https://github.com/watchdogio/watchdog-proxy) in place of the direct script. Automatic and manual pageviews on the same route can double-count a visit's views.
+For a first-party installation, use the [Cloudflare Worker or Node.js proxy embed](https://watchdog.io/docs/first-party) in place of the direct script. Automatic and manual pageviews on the same route can double-count a visit's views.
 
 ## Tracking clients
 
