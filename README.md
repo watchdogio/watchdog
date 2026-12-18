@@ -2,7 +2,7 @@
 
 [Watchdog](https://watchdog.io) is analytics for websites and apps. Track pageviews, screen views and custom actions, watch activity in real time, and keep historical data in your own private S3-compatible bucket. The archive uses Parquet for event rows and JSON for summaries. You can build a local report directly from those files.
 
-[Start tracking](https://watchdog.io/docs/start) · [Open the demo](https://app.watchdog.io/demo/all) · [Choose a client](#tracking-clients) · [Build a local viewer](https://github.com/watchdogio/watchdog-bucket-spec)
+[Start tracking](https://watchdog.io/docs) · [Open the demo](https://app.watchdog.io/demo/all) · [Choose a client](#tracking-clients) · [Build a local viewer](https://github.com/watchdogio/watchdog-bucket-spec)
 
 ## Choose your integration
 
