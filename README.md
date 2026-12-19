@@ -9,6 +9,8 @@
 | Goal | Start here |
 | --- | --- |
 | Track a website automatically | [Browser tracker](https://watchdog.io/docs/tracker) for pageviews, SPA navigation and visible time |
+| Use Next.js App Router | [Next.js component and route](https://github.com/watchdogio/watchdog-nextjs) · [npm](https://www.npmjs.com/package/@watchdogio/nextjs) |
+| Serve the tracker with Rust and Axum | [Axum integration](https://github.com/watchdogio/watchdog-axum) · [crates.io](https://crates.io/crates/watchdogio-axum) |
 | Reduce third-party blocking on a Cloudflare site | [Cloudflare Worker + Wrangler](https://github.com/watchdogio/watchdog-cloudflare-worker) serves the script and collects events at `/insights` on your domain |
 | Run the first-party proxy on your own server | [Node.js route](https://github.com/watchdogio/watchdog-proxy) with offline tests |
 | Track app screens and actions | [Tracking clients](#tracking-clients) for 20 languages and platforms |

@@ -34,6 +34,13 @@ Use the [Node.js reference route](https://github.com/watchdogio/watchdog-proxy) 
 3. Set a five-second upstream timeout. Refuse redirects. Return the collector status with an empty body and `Cache-Control: no-store`. Map network errors to 502 and timeouts to 504. Do not retry.
 4. For browser installs also serve GET on the same route. Fetch `https://t.watchdog.io/w.js`, verify the JavaScript content type, and serve the unchanged script with a five-minute public cache lifetime.
 
+## Browser session recording
+
+The [Next.js](https://github.com/watchdogio/watchdog-nextjs) and [Axum](https://github.com/watchdogio/watchdog-axum) integrations follow the site's recording settings by default. A first-party proxy should preserve these two signals.
+
+- On a browser request, `Watchdog-Recording-Detection: off` or a top-level `recording_disabled: true` in the JSON batch disables detection for that request. Send the canonical opt-out header to the collector. The body flag also works with beacons, which cannot set custom headers.
+- On an HTTP 202 response, forward `Watchdog-Recording: check` only if the collector returned that exact value and detection was not disabled. Discard other upstream headers. The browser checks recording permission before capture. Ordinary analytics still works when recording is off.
+
 ## Test without production data
 
 Mock the transport and inspect a serialized synthetic event. Test byte limits with multibyte text, malformed JSON, an incorrect site, an empty batch, eleven events, spoofed headers and a missing proxy key. Check that a redirect cannot move credentials to another host.
